@@ -1,4 +1,4 @@
-# What are converters and how do I use them?
+## What are converters and how do I use them?
 Converters are used to convert a string to a type (e.g., int, decimal, etc.) or to convert a type to a string; thus, converters are used for reading and writing CSV files.  Even if you do not explicitly specify a converter, a default converter will be used based on a class property type.  There are a number of built in converters, but you are free to create your own if these don't suit your needs.
 
 ## How do converters work?
