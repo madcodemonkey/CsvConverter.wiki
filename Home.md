@@ -1,5 +1,7 @@
-Documentation can be found [here](https://github.com/madcodemonkey/CsvConverter/blob/master/README.md) in the README.md file.
+I'm still in the process of moving documentation out of the repository to the wiki.  So for now, documentation can be found [here](https://github.com/madcodemonkey/CsvConverter/blob/master/README.md) in the README.md file.
 
+
+# Work in progress......
 
 ## CsvConverter (Version 2)
 
