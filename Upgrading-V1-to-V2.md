@@ -11,8 +11,7 @@
 - Configuration settings changes
     - Configuration.IgnoreBlankRows property on the reader or writer service was renamed to BlankRowsAreReturnedAsNull because that's what it was really doing in V1.
 - pre-converters changes
-	- See "How do I create a custom converter?" instructions: 
-	  https://github.com/madcodemonkey/CsvConverter/blob/master/docs/Converters/Converters-Main.md
+	- See ["How do I create a custom converter?" instructions](Advanced-Converters)
 		- Don't forget to set IsPreConverter = true in the attribute; otherwise, it will become the converter instead.
 	- Any string converter can now be used as a pre-converter
 	- Replacements for the old pre-converters:
