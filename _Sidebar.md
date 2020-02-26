@@ -1,4 +1,4 @@
-[[Home]]
-- test
-[[Reading]]
-- test
+- [[Home]]
+  - test
+- [[Reading]]
+  - test
