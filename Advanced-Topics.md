@@ -16,4 +16,4 @@ Converters are used to convert a string to a type (e.g., int, decimal, etc.) or 
 
 ## How do I create a custom converter?
 - [How do you create a custom converter?](Advanced-Converters-custom)
-- [How do you create a string converter?](Advanced-Converters-custom-string.md)
+- [How do you create a string converter?](Advanced-Converters-custom-string)
