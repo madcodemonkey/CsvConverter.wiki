@@ -1,4 +1,4 @@
-## Sumary
+## Summary
 
 In this simple example, we will control the order of the CSV columns.
 
