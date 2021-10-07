@@ -1,6 +1,7 @@
-## CsvConverter (Version 2)
-
+## <img src="https://github.com/madcodemonkey/CsvConverter/blob/master/icon.png" width="42" height="42" /> CsvConverter (Version 2)
 A simple .NET Standard 2.0 library for writing and reading CSV files using a List of T as the input or received output of the operation.
+
+
 
 ## Reading and Writing
 Follow these links to learn more about a specific topic:
