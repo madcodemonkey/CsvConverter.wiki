@@ -10,7 +10,7 @@ Follow these links to learn more about a specific topic:
 
 ## Advanced topics
 - [How do converters work?](Advanced-How-They-Work)
-- [What built in converters come with the project?](Advanced-Built-In)
+- [What built in converters come with the project?](Advanced-Topics#what-built-in-converters-come-with-the-project)
 - [How do I create a custom converter?](Advanced-Built-In)
 
 ## Code Notes
