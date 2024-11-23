@@ -9,7 +9,7 @@ Follow these links to learn more about a specific topic:
 - [Writing CSV files](Writing) - write a List of T to a CSV file.
 
 ## Advanced topics
-- [How do converters work?](Advanced-How-They-Work)
+- [How do converters work?](Advanced-Topics)
 - [What built in converters come with the project?](Advanced-Topics#what-built-in-converters-come-with-the-project)
 - [How do I create a custom converter?](Advanced-Converters-custom)
 
