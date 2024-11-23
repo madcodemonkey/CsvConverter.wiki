@@ -11,7 +11,7 @@ Follow these links to learn more about a specific topic:
 ## Advanced topics
 - [How do converters work?](Advanced-How-They-Work)
 - [What built in converters come with the project?](Advanced-Topics#what-built-in-converters-come-with-the-project)
-- [How do I create a custom converter?](Advanced-Built-In)
+- [How do I create a custom converter?](Advanced-Converters-custom)
 
 ## Code Notes
 - If you download the code so that you can compile it yourself, you must install [.NET Core 8 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/8.0) and .NET Framework 4.8.1 to compile it or you will get lots of errors in the test projects. 
