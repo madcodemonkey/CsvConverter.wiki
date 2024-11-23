@@ -14,7 +14,7 @@ Follow these links to learn more about a specific topic:
 - [How do I create a custom converter?](Advanced-Built-In)
 
 ## Code Notes
-- If you download the code so that you can compile it yourself, you must install [.NET Core 3.1 SDK](https://dotnet.microsoft.com/download/dotnet/3.1) to compile it or you will get lots of errors. 
+- If you download the code so that you can compile it yourself, you must install [.NET Core 8 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/8.0) and .NET Framework 4.8.1 to compile it or you will get lots of errors in the test projects. 
 
 ## NuGet
 [NuGet project can be found here.](https://www.nuget.org/packages/CsvConverter/)
